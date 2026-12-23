@@ -1,0 +1,25 @@
+{
+  "tool": "AI Song Maker \u2014 Make Songs With AI Online | MusicToVideo",
+  "url": "https://musictovideo.im/ai-song-maker",
+  "free_preview": "Unlimited browser WebAudio chord progression, drum groove & BPM sketch pad ($0, no login)",
+  "track_modes": [
+    "Vocals + Music",
+    "Instrumental"
+  ],
+  "chord_progressions": [
+    "I-V-vi-IV",
+    "vi-IV-I-V",
+    "ii-V-I-vi",
+    "i-VII-VI-VII"
+  ],
+  "groove_patterns": [
+    "Pop Backbeat",
+    "Four-on-Floor",
+    "Half-Time Chill",
+    "Acoustic Pulse",
+    "No Drums"
+  ],
+  "output_format": "48 kHz stereo MP3",
+  "cost_per_song_credits": 6,
+  "pricing": "$4.90 one-time Starter Pack (45 credits, 7 songs) or $9.90 Try Pack (100 credits, 16 songs); zero subscription"
+}
